@@ -1,132 +1,272 @@
 # 👋 Hi, I'm Adebayo Osunbiyi
 
-## 🧠 Senior Backend Engineer (Java | Spring Boot | Fintech Systems)
+# Principal Backend Engineer | Enterprise Solution Architect
 
-I design and build **enterprise-grade backend systems** with a focus on **fintech, banking systems, workflow engines, and scalable APIs**.
+I design and build **enterprise-grade software platforms** using **Java, Spring Boot, and ASP.NET Core**, specializing in FinTech, Enterprise Resource Planning (ERP), Banking, Workflow Automation, Hospitality, Supply Chain, and AI-enabled business systems.
 
-Specialized in building systems that go beyond CRUD — including:
-
-* Core Banking Systems
-* Financial Accounting Systems (General Ledger)
-* Approval Workflow Engines
-* Loan & Credit Systems
-* Secure API Architectures
+My passion is building **scalable, secure, and production-ready enterprise platforms** that solve complex business problems through clean architecture, Domain-Driven Design (DDD), and modern engineering practices.
 
 ---
 
-# 🚀 What I Do
+# 🚀 What I Build
 
-* 🏦 Design Core Banking & Financial Systems
-* 🔁 Build Workflow & Approval Engines
-* 💸 Develop Loan & Credit Management Systems
-* 🔐 Secure backend systems using JWT & RBAC
-* ⚙️ Build scalable REST APIs using Spring Boot
-* 🧠 Design domain-driven backend architectures
+🏢 Enterprise Resource Planning (ERP) Platforms
 
----
+🏦 Core Banking Systems
 
-# 🏗️ Featured Projects
+🔁 Workflow & Approval Automation Platforms
 
-## 🏦 BankEdge – Core Banking System
+💰 Financial Accounting Systems
 
-Enterprise-grade microfinance banking system.
+🛡️ Fraud Detection & Risk Management Platforms
 
-* Customer onboarding (KYC-ready design)
-* Loan lifecycle management
-* Teller & cash management system
-* Double-entry accounting (General Ledger)
-* Audit & compliance tracking
-* Approval workflow engine (configurable, multi-step)
+🏨 Hospitality Management Systems
 
-👉 https://github.com/adebayo-osun-r/BankEdge.API
+📦 Procurement & Supply Chain Platforms
+
+👥 HR & Payroll Systems
+
+🔐 Enterprise Security & RBAC Frameworks
+
+📊 Dashboard & Business Analytics Platforms
 
 ---
 
-## 🔁 BankEdge Approval System (Module)
+# 🌟 Featured Enterprise Platforms
 
-Enterprise workflow engine for banking approvals.
+## 🏢 ERP360 Enterprise Platform
 
-* Dynamic approval configurations
-* Multi-step role-based approvals
-* SLA tracking & escalation engine
-* Auto-rejection for overdue tasks
-* Fully auditable workflow history
+A comprehensive modular ERP ecosystem designed to support modern enterprises.
 
----
+### Major Modules
 
-## 🛒 BabsonTech – E-commerce & Lottery Platform
+- Security & RBAC
+- Workflow Engine
+- Procurement
+- Inventory Management
+- Finance & Accounting
+- Hospitality Management
+- Housekeeping
+- HR & Payroll
+- Point of Sale (POS)
+- Dashboard & Analytics
+- Master Data Management
+- Notification Framework
 
-Fullstack system built with Spring Boot + React.
+**Technology**
 
-* JWT authentication & RBAC
-* Redis caching for performance
-* Automated lottery engine
-* Admin analytics dashboard
-* Dockerized deployment
-
-👉 https://github.com/adebayo-osun-r/babsontech-api
-
----
-
-# ⚙️ Tech Stack
-
-**Backend:**
-
-* Java 17+
-* Spring Boot 3
-* Spring Security
-* Hibernate / JPA
-
-**Databases:**
-
-* PostgreSQL
-* MySQL
-* SQL Server
-
-**Architecture & Tools:**
-
-* Redis (Caching)
-* Docker
-* REST APIs
-* JWT Authentication
-* Domain-Driven Design (DDD)
+Java 21 • Spring Boot 3.5 • PostgreSQL • Spring Security • JWT • MapStruct • Docker
 
 ---
 
-# 🧠 Engineering Focus
+## 🔁 OpenApproval
 
-I focus on building systems with:
+An enterprise-grade workflow automation platform designed to eliminate hardcoded approval logic.
 
-* Scalability (horizontal-ready APIs)
-* Financial accuracy (ledger-based systems)
-* Auditability (compliance-ready logs)
-* Workflow automation (approval engines)
-* Clean modular architecture (DDD-based design)
+### Features
+
+- Policy-driven approval workflows
+- Multi-stage approvals
+- Dynamic approver resolution
+- Delegation
+- Escalation
+- SLA Management
+- Reminder Policies
+- Approval History
+- Audit Trail
+- Event-driven Notifications
+- Multi-Tenant Architecture
 
 ---
 
-# 🔮 What I'm Currently Exploring
+## 🏦 BankEdge
 
-* Event-driven architectures (Kafka)
-* Microservices decomposition of monolith systems
-* Cloud deployment (AWS, Docker, Kubernetes)
-* Real-time financial dashboards
-* System design optimization for fintech platforms
+Enterprise Core Banking Platform.
+
+### Features
+
+- Customer Onboarding
+- KYC
+- Multi-Account Banking
+- Loan Management
+- Accounting Engine
+- General Ledger
+- Teller Operations
+- Workflow Automation
+- Audit Framework
+- Financial Reporting
+
+---
+
+## 🛡️ Zallpy AI Fraud Detection Platform
+
+Enterprise fraud prevention platform combining:
+
+- Rule Engine
+- Behavioral Analytics
+- Machine Learning
+- Risk Scoring
+- Login Anomaly Detection
+- Transaction Monitoring
+- Fraud Alerting
+- Audit Logging
+
+---
+
+## 🏨 ERP360 Hospitality Platform
+
+Complete hospitality management platform.
+
+- Reservations
+- Guest Management
+- Housekeeping
+- Restaurant
+- POS
+- Billing
+- Inventory
+- Maintenance
+- Business Analytics
+
+---
+
+## 📦 ERP360 Supply Chain Platform
+
+Enterprise Supply Chain & Procurement solution.
+
+- Procurement
+- Supplier Management
+- Inventory
+- Warehousing
+- Logistics
+- Shipment Tracking
+- Purchase Orders
+- Invoice Processing
+- Operational Analytics
+
+---
+
+# 💻 Technology Stack
+
+## Languages
+
+- Java 21
+- C#
+- SQL
+- JavaScript
+- TypeScript
+
+## Backend
+
+- Spring Boot
+- ASP.NET Core
+- Spring Data JPA
+- Hibernate
+- Entity Framework Core
+
+## Architecture
+
+- Domain-Driven Design (DDD)
+- Clean Architecture
+- Modular Monolith
+- Layered Architecture
+- Event-Driven Architecture
+- Multi-Tenant SaaS
+- Enterprise Integration Patterns
+
+## Security
+
+- Spring Security
+- JWT
+- RBAC
+- ASP.NET Identity
+
+## Databases
+
+- PostgreSQL
+- MySQL
+- SQL Server
+
+## DevOps & Tools
+
+- Docker
+- Maven
+- Gradle
+- Git
+- Redis
+- MapStruct
+- OpenAPI
+- Swagger
+- Micrometer
+- Caffeine Cache
+
+---
+
+# 🏗 Engineering Philosophy
+
+I believe enterprise software should be:
+
+- Business-driven
+- Modular
+- Secure
+- Scalable
+- Maintainable
+- Highly Testable
+- Performance Optimized
+- Cloud Ready
+- API First
+- Production Ready
+
+I enjoy transforming complex business requirements into clean, maintainable software architectures that can evolve as organizations grow.
+
+---
+
+# 🌱 Currently Building
+
+🚀 ERP360 Enterprise Platform
+
+🚀 OpenApproval Workflow Platform
+
+🚀 AI-enabled Enterprise Services
+
+🚀 Multi-Tenant SaaS Architecture
+
+🚀 Enterprise Design Systems
+
+---
+
+# 📊 Current Areas of Interest
+
+- Enterprise Architecture
+- Domain-Driven Design
+- Workflow Automation
+- FinTech
+- ERP Systems
+- Event-Driven Architecture
+- Distributed Systems
+- Artificial Intelligence
+- Software Design Patterns
+- Cloud Native Applications
 
 ---
 
 # 📫 Let's Connect
 
-* GitHub: https://github.com/adebayo-osun-r
-* Email: [adebayo.osunbiyi.a@gmail.com](mailto:adebayo.osunbiyi.a@gmail.com)
+📧 Email
+
+**adebayo.osunbiyi.a@gmail.com**
+
+💻 GitHub
+
+https://github.com/adebayo-osun-r
 
 ---
 
-# ⭐ Why My Work Stands Out
+# ⭐ My Mission
 
-I don’t just build APIs — I build **real-world financial systems and workflow engines** that simulate enterprise banking environments, including:
+I don't just build backend APIs.
 
-* Core banking logic
-* Approval workflows
-* Financial ledger systems
-* Audit-compliant backend systems
+I design **enterprise platforms** that power businesses.
+
+From banking systems and ERP platforms to workflow automation and fraud detection, my goal is to build software that is secure, scalable, maintainable, and capable of supporting mission-critical business operations.
+
+> **"Building enterprise platforms that stand the test of scale, complexity, and time."**
